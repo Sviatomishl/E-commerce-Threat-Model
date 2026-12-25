@@ -1,0 +1,31 @@
+{
+  "version": "2.6.2",
+  "release_version": "1",
+  "released_at": "2025-12-25",
+  "summary": {
+    "title": "E-commerce Threat Model",
+    "owner": "Більдін А. С.",
+    "description": "Модель загроз для базового інтернет-магазину.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "High-Level Architecture",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Кушнерьов О. С.",
+    "threatTop": 0
+  }
+}
