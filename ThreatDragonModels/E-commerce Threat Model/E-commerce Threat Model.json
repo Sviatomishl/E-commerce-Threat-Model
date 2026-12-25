@@ -21,11 +21,796 @@
         "placeholder": "New STRIDE diagram description",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
         "version": "2.6.2",
-        "cells": []
+        "cells": [
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB1 – Internet / Application",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB1 – Internet / Application"
+            ],
+            "id": "ed6cc110-f72d-49ff-8114-f169e5cac970",
+            "source": {
+              "cell": "bd136802-e576-4385-ad07-17243a057ab3",
+              "port": "cedf4d07-4676-42e7-b10e-a4aaf3db672c"
+            },
+            "target": {
+              "cell": "940e13c7-6f35-4f78-a33e-01d406705142",
+              "port": "5dff89e1-f625-4f26-a0a1-80d87c1fe88b"
+            },
+            "vertices": [
+              {
+                "x": 220,
+                "y": 210
+              },
+              {
+                "x": 280,
+                "y": 240
+              }
+            ]
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": -1,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "TB2 – Application / Database",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              "TB2 – Application / Database"
+            ],
+            "id": "eaeb4c73-9fda-4fe5-b3f2-122c168331fe",
+            "source": {
+              "cell": "940e13c7-6f35-4f78-a33e-01d406705142",
+              "port": "4d34c19d-9947-4b42-8e7e-4dd74e4663a1"
+            },
+            "target": {
+              "cell": "270b326d-39b7-46ef-babc-7c0a1b118571",
+              "port": "0e3aaf8d-3009-4f4f-900e-4fc631292a17"
+            },
+            "vertices": [
+              {
+                "x": 590,
+                "y": 230
+              },
+              {
+                "x": 680,
+                "y": 330
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 160,
+              "y": 40
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Customer"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "61abc1b3-74bc-4949-b4fc-d7e13b725020"
+                },
+                {
+                  "group": "right",
+                  "id": "0d5a8975-0698-47fc-942c-65b09c370bfc"
+                },
+                {
+                  "group": "bottom",
+                  "id": "cedf4d07-4676-42e7-b10e-a4aaf3db672c"
+                },
+                {
+                  "group": "left",
+                  "id": "3b83dab7-5f2f-448a-a333-0e0a68a17029"
+                }
+              ]
+            },
+            "id": "bd136802-e576-4385-ad07-17243a057ab3",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Customer",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 403,
+              "y": 150
+            },
+            "size": {
+              "width": 120,
+              "height": 80
+            },
+            "attrs": {
+              "text": {
+                "text": "Web\nApplication"
+              },
+              "body": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "89805085-37d7-45aa-8590-af267d7f9c64"
+                },
+                {
+                  "group": "right",
+                  "id": "ebc06add-7cc7-4f40-a84d-a43e60b8b507"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4d34c19d-9947-4b42-8e7e-4dd74e4663a1"
+                },
+                {
+                  "group": "left",
+                  "id": "5dff89e1-f625-4f26-a0a1-80d87c1fe88b"
+                }
+              ]
+            },
+            "id": "940e13c7-6f35-4f78-a33e-01d406705142",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Process",
+              "name": "Web\nApplication",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": [
+                {
+                  "id": "db4365b6-07b6-46dc-bc1b-8a8dacbe987a",
+                  "title": "SQL-ін'єкція",
+                  "status": "Open",
+                  "severity": "Medium",
+                  "type": "Tampering",
+                  "description": "Зловмисник може надати спеціально підготовлені вхідні дані, які змінюють зміст запиту до бази даних, що потенційно дозволяє зчитувати або змінювати конфіденційні дані.",
+                  "mitigation": "Використовуйте параметризовані запити або безпечний ORM, перевіряйте вхідні дані, застосовуйте принцип найменших привілеїв для доступу до бази даних і уникайте розкриття детальних помилок SQL.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 2,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "spoofing": 0,
+                "tampering": 2,
+                "repudiation": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0,
+                "elevationOfPrivilege": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 403,
+              "y": 320
+            },
+            "size": {
+              "width": 120,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Database"
+              },
+              "topLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "83d6c0ce-3631-447e-838f-3c4ff5bef201"
+                },
+                {
+                  "group": "right",
+                  "id": "0e3aaf8d-3009-4f4f-900e-4fc631292a17"
+                },
+                {
+                  "group": "bottom",
+                  "id": "65af67ac-b52b-4b73-85c9-211650885bf1"
+                },
+                {
+                  "group": "left",
+                  "id": "d1c3250b-06ff-4f66-88b2-a2b0e232b0f5"
+                }
+              ]
+            },
+            "id": "270b326d-39b7-46ef-babc-7c0a1b118571",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Store",
+              "name": "Database",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isALog": false,
+              "isEncrypted": false,
+              "isSigned": false,
+              "storesCredentials": false,
+              "storesInventory": false,
+              "threats": [
+                {
+                  "id": "7ce15859-5fe6-418f-a657-7177ea2b92ae",
+                  "title": "Несанкціонований доступ до бази даних",
+                  "status": "Open",
+                  "severity": "Critical",
+                  "type": "Repudiation",
+                  "description": "Зловмисник або внутрішній користувач із надмірними правами доступу може отримати несанкціонований доступ до інформації про клієнтів, облікових даних або записів про замовлення.",
+                  "mitigation": "Обмежте доступ до бази даних лише авторизованими хостами застосунків, застосовуйте принцип найменших привілеїв і контроль доступу на основі ролей, вимагайте багатофакторної автентифікації (MFA) для адміністративного доступу, а також здійснюйте аудит активності в базі даних.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 3,
+                  "score": ""
+                }
+              ],
+              "threatFrequency": {
+                "tampering": 0,
+                "repudiation": 1,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
+            }
+          },
+          {
+            "position": {
+              "x": 720,
+              "y": 160
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Payment\nGateway"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "61abc1b3-74bc-4949-b4fc-d7e13b725020"
+                },
+                {
+                  "group": "right",
+                  "id": "0d5a8975-0698-47fc-942c-65b09c370bfc"
+                },
+                {
+                  "group": "bottom",
+                  "id": "cedf4d07-4676-42e7-b10e-a4aaf3db672c"
+                },
+                {
+                  "group": "left",
+                  "id": "3b83dab7-5f2f-448a-a333-0e0a68a17029"
+                }
+              ]
+            },
+            "id": "603eacc0-8b6c-4b46-84af-74f008cba1d2",
+            "zIndex": 4,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Payment\nGateway",
+              "description": "",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "SQL Queries / User Data",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "SQL Queries / User Data"
+            ],
+            "id": "398d2787-70d3-4e08-a465-1bba466be364",
+            "source": {
+              "cell": "940e13c7-6f35-4f78-a33e-01d406705142",
+              "port": "4d34c19d-9947-4b42-8e7e-4dd74e4663a1"
+            },
+            "target": {
+              "cell": "270b326d-39b7-46ef-babc-7c0a1b118571",
+              "port": "83d6c0ce-3631-447e-838f-3c4ff5bef201"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Payment API Call",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "89120085-4012-4011-8b7f-5e0b92440562",
+                  "title": "Відмова в обслуговуванні під час пікового навантаження",
+                  "status": "Open",
+                  "severity": "Low",
+                  "type": "Denial of service",
+                  "description": "Раптовий сплеск трафіку або шкідливі запити можуть перевантажити застосунок чи вичерпати ліміти платіжного API, що призведе до переривання процесу оформлення замовлення під час періоду високого попиту — наприклад, у «Чорну п’ятницю».",
+                  "mitigation": "Використовуйте обмеження швидкості, захист WAF/CDN, моніторинг, тайм-аути, обмежені повторні спроби з експоненціальним відкладенням, черги та вимикачі ланцюгів. Плануйте потужність для пікового навантаження.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 4,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 1
+              }
+            },
+            "labels": [
+              "Payment API Call"
+            ],
+            "id": "28ec5f13-69fe-4f76-a60c-205245b4296e",
+            "source": {
+              "cell": "940e13c7-6f35-4f78-a33e-01d406705142",
+              "port": "ebc06add-7cc7-4f40-a84d-a43e60b8b507"
+            },
+            "target": {
+              "cell": "603eacc0-8b6c-4b46-84af-74f008cba1d2",
+              "port": "3b83dab7-5f2f-448a-a333-0e0a68a17029"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "red",
+                "strokeWidth": 2.5,
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS Request / Login credentials",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": true,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [
+                {
+                  "id": "da6f5a18-b2e0-4e47-b2cc-e29ccc89639a",
+                  "title": "Перехоплення облікових даних (Sniffing).",
+                  "status": "Open",
+                  "severity": "High",
+                  "type": "Information disclosure",
+                  "description": "Зловмисник у відкритій Wi-Fi мережі може перехопити трафік користувача, якщо він передається без шифрування.",
+                  "mitigation": "Використання протоколу TLS (HTTPS) з конфігурацією HSTS.",
+                  "modelType": "STRIDE",
+                  "new": false,
+                  "number": 1,
+                  "score": ""
+                }
+              ],
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 2,
+                "denialOfService": 0
+              }
+            },
+            "labels": [
+              "HTTPS Request / Login credentials"
+            ],
+            "id": "2d9ae2ab-1c76-476a-aba7-d390393fda4c",
+            "source": {
+              "cell": "bd136802-e576-4385-ad07-17243a057ab3",
+              "port": "0d5a8975-0698-47fc-942c-65b09c370bfc"
+            },
+            "target": {
+              "cell": "940e13c7-6f35-4f78-a33e-01d406705142",
+              "port": "5dff89e1-f625-4f26-a0a1-80d87c1fe88b"
+            },
+            "vertices": [
+              {
+                "x": 360,
+                "y": 160
+              }
+            ]
+          }
+        ]
       }
     ],
     "diagramTop": 1,
     "reviewer": "Кушнерьов О. С.",
-    "threatTop": 0
+    "threatTop": 4
   }
 }
